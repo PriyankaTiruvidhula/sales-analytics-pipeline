@@ -31,7 +31,7 @@ pytest -q                       # data-quality and query tests
 - `src/salespipe/generate_data.py`, `pipeline.py`, `report.py`, `run_all.py`
 - `sql/` the SQL queries
 - `tests/` cleaning rules, load integrity, query results on a known tiny dataset
-- `reports/` sample output (summary and charts from one run)
+- `reports/` sample summary from one run (the PNG charts are generated here when you run the pipeline)
 
 ## Limits
 
